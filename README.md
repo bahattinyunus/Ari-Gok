@@ -69,3 +69,7 @@ Eğer senin de hayatını kolaylaştıran bir metodun, sadeleşme hikayen veya m
 ---
 
 > **Unutma:** Minimalizm bir varış noktası değil, bir yoldur. Her `git commit` attığında, hayatından bir fazlalığı silmiş olmanın hafifliğini hisset.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
